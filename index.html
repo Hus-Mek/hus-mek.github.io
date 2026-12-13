@@ -196,7 +196,25 @@
   }
 
   @media (max-width:759px){
-    .chapter{top:calc(max(env(safe-area-inset-top,0px),0px) + 64px);right:var(--pad)}
+    :root{--pad:20px}
+    .chapter{top:calc(max(env(safe-area-inset-top,0px),0px) + 64px);right:var(--pad);font-size:13.5px}
+    .film{height:650svh}
+    .film-sticky{width:100svw;height:100svh;height:100dvh}
+    .film-media{position:absolute;inset:0;overflow:hidden}
+    .film-poster,.film-video{width:100svw;height:100svh;height:100dvh;object-fit:cover;object-position:center 40%;transform:scale(1.5);transform-origin:center 42%}
+    .beat{left:20px;right:20px;bottom:calc(76px + var(--bottom))}
+    .beat .line{font-size:clamp(44px,12.5vw,58px);line-height:1.02}
+    .beat .sub{font-size:17.5px;line-height:1.6;margin-top:18px}
+    .pill{font-size:13.5px;padding:13px 18px;min-height:44px}
+    .cue{font-size:12.5px}
+    section{padding:72px var(--pad)}
+    .manifesto p{font-size:clamp(30px,8vw,40px)}
+    .manifesto .tail,.lede{font-size:17px}
+    .row h3{font-size:23px}.row p,.svc p{font-size:16.5px}
+    .svc h3{font-size:20px}
+    .num .big{font-size:clamp(48px,14vw,68px)}
+    .num .cap{font-size:14.5px}
+    body.static .film-media{height:100svh;height:100dvh}
   }
   @media (min-width:760px){
     :root{--pad:44px}
