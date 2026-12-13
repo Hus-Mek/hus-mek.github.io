@@ -4,7 +4,15 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Husam Mekhallalati</title>
-    <meta name="description" content="Husam Mekhallalati is an AI engineer in Riyadh who builds LLM systems for Arabic and English documents.">
+    <meta name="description" content="Husam Mekhallalati is an AI engineer in Riyadh who builds LLM systems for Arabic and English documents, government digital-service assessment, and behavioural-science programmes.">
+    <link rel="canonical" href="https://husammek.is-a.dev/">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Husam Mekhallalati — AI Engineer">
+    <meta property="og:description" content="Arabic-first AI systems for government and consulting: document review, maturity assessment, tender intelligence, and behavioural insights. Built to be audited.">
+    <meta property="og:url" content="https://husammek.is-a.dev/">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Husam Mekhallalati — AI Engineer">
+    <meta name="twitter:description" content="Arabic-first AI systems for government and consulting, built to be audited.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
     <style>
@@ -249,6 +257,7 @@
                         <li><a href="#about">About</a></li>
                         <li><a href="#experience">Experience</a></li>
                         <li><a href="#projects">Projects</a></li>
+                        <li><a href="#services">Services</a></li>
                     </ul>
                 </nav>
             </div>
@@ -266,6 +275,7 @@
                 <p>At <strong>Hawaz</strong>, a Riyadh consultancy that serves Saudi government entities, I automate the consulting work itself. Jobs that used to mean days of reading Arabic documents and filling spreadsheets now run end to end: my systems ingest hundreds of pages, score them against official frameworks, and hand the team a finished draft with the evidence behind every finding. Consultants spend their time on judgement and the client instead of data entry.</p>
                 <p>What that looks like in practice: an assessor that scores a government platform across all <strong>20 axes of the DGA Digital Experience Maturity Index</strong> and checks itself against the official results; <strong>Rasid</strong>, which tracks <strong>8,700+ Saudi government tenders</strong>, extracts their evaluation criteria, and ranks every opportunity so the bid team knows where to compete; and a review agent that reads a full contract or proposal in one pass and catches contradictions, date errors, and conflicting figures before the client does.</p>
                 <p>These systems are built to be trusted in government work. Code computes every number, the model does the judging, and any finding it can't quote from the source is dropped. They run on the firm's own GPUs with Saudi PII anonymized, so confidential client documents never go to a third-party cloud.</p>
+                <p>Alongside the engineering, I work at the intersection of <strong>AI and behavioural science</strong>: COM-B diagnosis pipelines that turn surveys and transcripts into intervention designs, health-screening messaging for Saudi programmes, and deliberation tooling for post-conflict settings — including voice-first Arabic interfaces for participants who can't rely on written text.</p>
                 <p>Before Riyadh I lived in the Netherlands, where I completed an <strong>M.Sc. in Applied Data Science</strong> at Utrecht University, wrote my thesis on satellite imagery at Readar, analyzed logistics data at Coty, and freelanced on data pipelines and scrapers. I'm British and Irish, and a native speaker of English and Arabic.</p>
             </section>
 
@@ -374,7 +384,47 @@
                             <ul class="tags"><li>Flask</li><li>PostgreSQL</li><li>React</li></ul>
                         </div>
                     </li>
+                
+                    <li class="item">
+                        <div class="item-date">Open source</div>
+                        <div>
+                            <h3><a href="https://github.com/Hus-Mek/meeting-minutes" target="_blank" rel="noopener">Meeting Minutes Generator</a></h3>
+                            <p>Turns a diarized transcript plus human notes into a formal Arabic محضر اجتماع. Notes decide what matters; the transcript is ground truth for names, numbers and decisions. CLI and a document-grade web GUI.</p>
+                            <ul class="tags"><li>Python</li><li>FastAPI</li><li>React</li><li>Arabic NLP</li></ul>
+                        </div>
+                    </li>
+                    <li class="item">
+                        <div class="item-date">Open source</div>
+                        <div>
+                            <h3><a href="https://github.com/Hus-Mek/pr-gate-action" target="_blank" rel="noopener">PR Gate</a></h3>
+                            <p>A reusable GitHub Actions workflow that gates pull requests by risk: a deterministic classifier sets the tier, the tier decides how much AI review a change gets, and high-risk changes need two independent review passes to agree before a finding blocks the merge.</p>
+                            <ul class="tags"><li>GitHub Actions</li><li>AI review</li><li>Python</li></ul>
+                        </div>
+                    </li>
+                    <li class="item">
+                        <div class="item-date">Open source</div>
+                        <div>
+                            <h3><a href="https://github.com/Hus-Mek/algorithmic-consensus" target="_blank" rel="noopener">Algorithmic Consensus</a></h3>
+                            <p>Deliberation platform for post-conflict peacebuilding, inspired by vTaiwan and Polis. Anonymous card-by-card voting, voice input via Whisper for Syrian Arabic dialects, and bridge detection that finds statements both sides already agree on. The AI transcribes and measures; it never writes the content.</p>
+                            <ul class="tags"><li>Whisper</li><li>AraBERT</li><li>FastAPI</li><li>React</li></ul>
+                        </div>
+                    </li>
+                    <li class="item">
+                        <div class="item-date">Research</div>
+                        <div>
+                            <h3>Baleegh — Behavioural Propagation, Tested Honestly</h3>
+                            <p>Can behavioural logs impute COM-B survey answers for people who never answered? I tested it on NHANES accelerometry data for 4,424 people, with answers withheld and scored against the hidden truth. The answer was no — and the write-up shows exactly why, and what would have to change for it to work.</p>
+                            <ul class="tags"><li>COM-B</li><li>Applied ML</li><li>Evaluation</li></ul>
+                        </div>
+                    </li>
                 </ul>
+            </section>
+
+            <section id="services" class="about">
+                <h2 class="section-title">Services</h2>
+                <p>I take on a small number of advisory and build engagements for government, consulting and civil-society organisations in Saudi Arabia and the wider region, including Syria and the Levant:</p>
+                <p><strong>Arabic document AI</strong> — minutes, contract and proposal review, legal and regulatory explorers, with quote-verified findings. <strong>Digital-service assessment</strong> — automated maturity scoring calibrated against official results. <strong>Behavioural insights</strong> — COM-B diagnosis, survey and transcript analysis, intervention design with honest evaluation. <strong>AI evaluation and governance</strong> — answer-key benchmarking, held-out validation, and deterministic guardrails around LLM systems.</p>
+                <p>Every system is built the same way: code computes the numbers, the model does bounded judging, and anything that can't be traced to a source is dropped. If that is what your programme needs, <a class="cv-link" href="mailto:husam2200@gmail.com?subject=Engagement%20enquiry">email me</a>.</p>
             </section>
 
             <footer>
